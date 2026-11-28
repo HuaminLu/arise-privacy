@@ -1,8 +1,7 @@
 ---
+layout: page
 title: Arise privacy policy
 ---
-
-# Arise privacy policy
 
 _Last updated: 28 November 2026_
 

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <meta name="theme-color" content="#0e0e11">
+  <link rel="icon" href="../img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../img/icon.png" alt="">Arise</a>
+      <nav><a class="tag" href="../">Home</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="doc">
+      <div class="text">
+        <span class="kicker" style="--accent: var(--mint)">Privacy</span>
+        <h1>{{ page.title }}</h1>
+        {{ content }}
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Arise · Android alarm clock</span>
+      <nav>
+        <a class="tag" href="../">Home</a>
+        <a class="tag" href="https://github.com/HuaminLu/arise-privacy/issues">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,200 @@
+/* Arise website: the app's own colours, Nunito, chunky 3D chips and cards. */
+:root {
+  --bg: #0e0e11;
+  --card: #1a1a1f;
+  --card-hi: #222228;
+  --line: #2e2e36;
+  --line-hi: #3c3c46;
+  --text: #f5f5f7;
+  --soft: #a2a2ad;
+  --faint: #62626c;
+  --sun: #ffc53d; --sun-lip: #cc9411;
+  --sky: #4cc3ff; --sky-lip: #1f8fc9;
+  --coral: #ff6b5e; --coral-lip: #c9443a;
+  --mint: #3ddc97; --mint-lip: #1fa56c;
+  --violet: #a58bff; --violet-lip: #7458db;
+  --lime: #9bd64b; --lime-lip: #6ca324;
+  --orange: #ff9f43; --orange-lip: #cf7417;
+  --pad: 20px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Nunito", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+a { color: var(--sky); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { display: block; max-width: 100%; height: auto; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 var(--pad); }
+
+/* ---- top bar ---- */
+.top {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid var(--line);
+}
+.top .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 900; font-size: 22px; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 10px; }
+.top nav { margin-left: auto; display: flex; gap: 8px; }
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border: 2px solid var(--line); border-radius: 12px;
+  color: var(--soft); font-weight: 800; font-size: 14px;
+}
+.tag:hover { color: var(--text); border-color: var(--line-hi); text-decoration: none; }
+
+/* ---- chunky things (a coloured face on a darker lip) ---- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  height: 56px; padding: 0 26px; border-radius: 18px;
+  background: var(--face, var(--sun)); color: var(--ink, #0e0e11);
+  box-shadow: 0 6px 0 var(--lip, var(--sun-lip));
+  font-weight: 900; font-size: 17px; letter-spacing: .06em; text-transform: uppercase;
+  transition: transform .06s, box-shadow .06s;
+}
+.btn:hover { text-decoration: none; filter: brightness(1.05); }
+.btn:active { transform: translateY(6px); box-shadow: 0 0 0 var(--lip, var(--sun-lip)); }
+.btn.ghost { --face: var(--card-hi); --lip: var(--line); --ink: var(--text); }
+.chip {
+  display: inline-block; padding: 0 .32em; border-radius: .3em;
+  background: var(--face, var(--sun)); color: #0e0e11;
+  box-shadow: 0 .12em 0 var(--lip, var(--sun-lip));
+}
+.sun { --face: var(--sun); --lip: var(--sun-lip); }
+.sky { --face: var(--sky); --lip: var(--sky-lip); }
+.coral { --face: var(--coral); --lip: var(--coral-lip); }
+.mint { --face: var(--mint); --lip: var(--mint-lip); }
+.violet { --face: var(--violet); --lip: var(--violet-lip); }
+.lime { --face: var(--lime); --lip: var(--lime-lip); }
+.orange { --face: var(--orange); --lip: var(--orange-lip); }
+
+/* ---- a phone around a real app screen ---- */
+.phone {
+  position: relative; width: 300px; max-width: 78vw;
+  padding: 10px; border-radius: 44px;
+  background: #050507; border: 2px solid var(--line-hi);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .55), 0 0 0 1px #000;
+}
+.phone .screen { border-radius: 34px; overflow: hidden; background: var(--bg); }
+.phone .bar {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 34px; padding: 0 22px 0 26px; font-size: 13px; font-weight: 800;
+}
+.phone .bar i { display: flex; gap: 5px; align-items: center; }
+.phone .bar b { display: block; width: 4px; border-radius: 1px; background: var(--text); }
+.phone .bar .bat { width: 20px; height: 10px; border: 2px solid var(--text); border-radius: 3px; padding: 1px; }
+.phone .bar .bat::after { content: ""; display: block; height: 100%; width: 75%; background: var(--text); border-radius: 1px; }
+.phone .cam {
+  position: absolute; top: 18px; left: 50%; width: 12px; height: 12px; margin-left: -6px;
+  border-radius: 50%; background: #000; border: 2px solid #15151a;
+}
+
+/* ---- hero ---- */
+.hero { position: relative; padding: 56px 0 72px; }
+.hero::before {
+  content: ""; position: absolute; inset: -120px 0 0; z-index: -1;
+  background: radial-gradient(600px 420px at 75% 40%, rgba(255, 197, 61, .16), transparent 70%),
+              radial-gradient(520px 380px at 15% 70%, rgba(165, 139, 255, .12), transparent 70%);
+}
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+.hero h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.12; font-weight: 900; margin: 18px 0 16px; }
+.hero p.lead { font-size: 20px; color: var(--soft); max-width: 30em; margin: 0 0 28px; }
+.hero .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 26px; }
+.hero .facts { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero .phone { margin: 0 auto; transform: rotate(3deg); }
+
+/* ---- feature rows: text in a card, phone beside it ---- */
+.feature { padding: 40px 0; }
+.feature .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.feature.flip .text { order: 2; }
+.feature .phone { margin: 0 auto; }
+/* A soft glow of the row's colour behind its phone. */
+.feature .wrap > .phone::before {
+  content: ""; position: absolute; inset: -60px; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--glow, var(--sun)) 22%, transparent), transparent);
+}
+.text {
+  background: var(--card); border: 2px solid var(--line); border-radius: 26px;
+  padding: 30px; box-shadow: 0 6px 0 var(--line);
+}
+.text h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.18; font-weight: 900; margin: 14px 0 12px; }
+.text p { color: var(--soft); font-size: 18px; margin: 0 0 16px; }
+.text ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.text li { display: flex; gap: 10px; align-items: flex-start; color: var(--text); }
+.text li .material-symbols-rounded { color: var(--accent, var(--sun)); font-size: 22px; margin-top: 1px; }
+.kicker {
+  display: inline-block; padding: 4px 10px; border-radius: 10px;
+  border: 2px solid var(--accent, var(--sun)); color: var(--accent, var(--sun));
+  font-size: 13px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase;
+}
+
+/* ---- grids of small cards ---- */
+.section-head { text-align: center; margin: 0 auto 26px; max-width: 34em; }
+.section-head h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 900; margin: 12px 0 0; line-height: 1.2; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.tile {
+  background: var(--card); border: 2px solid var(--line); border-radius: 22px;
+  padding: 20px; box-shadow: 0 5px 0 var(--line);
+}
+.tile .ic {
+  width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
+  background: var(--face); box-shadow: 0 4px 0 var(--lip); color: #0e0e11; margin-bottom: 14px;
+}
+.tile h3 { margin: 0 0 4px; font-size: 18px; font-weight: 900; }
+.tile p { margin: 0; color: var(--soft); font-size: 15px; }
+.block { padding: 48px 0; }
+
+/* ---- price / privacy cards ---- */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.duo .tile h3 { font-size: 22px; margin-bottom: 8px; }
+.duo .tile p { font-size: 16px; }
+
+/* ---- footer ---- */
+footer { border-top: 2px solid var(--line); margin-top: 40px; padding: 28px 0 40px; color: var(--faint); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---- the privacy policy page ---- */
+.doc { max-width: 760px; margin: 40px auto; }
+.doc .text h1 { font-size: clamp(30px, 4vw, 42px); font-weight: 900; margin: 0 0 6px; line-height: 1.2; }
+.doc .text p, .doc .text li { color: var(--soft); font-size: 17px; }
+.doc .text p em { color: var(--faint); font-style: normal; }
+.doc .text strong { color: var(--text); font-weight: 900; }
+.doc .text ul { list-style: disc; padding-left: 22px; display: block; }
+.doc .text li { display: list-item; margin-bottom: 6px; }
+.doc table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 8px 0 18px; font-size: 15px; }
+.doc th, .doc td { text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--line); vertical-align: top; }
+.doc th { color: var(--text); font-weight: 900; }
+.doc td { color: var(--soft); }
+.doc td:first-child { color: var(--text); width: 40%; }
+
+/* ---- phones and small screens ---- */
+@media (max-width: 860px) {
+  .hero .wrap, .feature .wrap { grid-template-columns: 1fr; gap: 30px; }
+  .feature.flip .text { order: 0; }
+  .hero { padding: 32px 0 40px; text-align: left; }
+  .hero .phone { transform: none; }
+  .grid { grid-template-columns: 1fr 1fr; }
+  .duo { grid-template-columns: 1fr; }
+  .top nav .hide-sm { display: none; }
+}
+@media (max-width: 520px) {
+  :root { --pad: 16px; }
+  .grid { grid-template-columns: 1fr; }
+  .text { padding: 22px; }
+  .btn { width: 100%; }
+  .doc table, .doc tbody, .doc tr, .doc td, .doc th { display: block; width: 100%; }
+  .doc thead { display: none; }
+  .doc td:first-child { padding-bottom: 0; border-bottom: 0; }
+}
