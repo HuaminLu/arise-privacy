@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Arise: Wake-Up Game Alarm</title>
-  <meta name="description" content="An alarm clock you can only turn off by playing. 28 wake-up games, study plans, timers and naps. No account, no ads, no tracking.">
+  <meta name="description" content="A reliable alarm clock you can only turn off by playing. Rings through restarts, power-offs and low battery. 28 wake-up games, study plans, timers. No account, no ads.">
   <meta name="theme-color" content="#0e0e11">
   <meta property="og:title" content="Arise: Wake-Up Game Alarm">
-  <meta property="og:description" content="The alarm you only stop by playing games.">
+  <meta property="og:description" content="The alarm you only stop by playing games. Built to never miss an alarm.">
   <meta property="og:image" content="https://huaminlu.github.io/arise-privacy/img/icon.png">
   <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +21,7 @@
     <div class="wrap">
       <a class="brand" href="./"><img src="img/icon.png" alt="">Arise</a>
       <nav>
+        <a class="tag hide-sm" href="#reliable">Reliable</a>
         <a class="tag hide-sm" href="#games">Games</a>
         <a class="tag hide-sm" href="#plans">Plans</a>
         <a class="tag" href="privacy/">Privacy</a>
@@ -34,7 +35,10 @@
         <div>
           <span class="kicker">Wake-up game alarm</span>
           <h1>The alarm you only stop by <span class="chip sun">playing games</span></h1>
-          <p class="lead">Win your wake-up games and it stops. Not before. Snooze, swiping it away and restarting your phone don't work.</p>
+          <ul class="lead">
+            <li><span class="material-symbols-rounded">verified_user</span>Built to never miss an alarm</li>
+            <li><span class="material-symbols-rounded">sports_esports</span>Win your games and it stops</li>
+          </ul>
           <div class="cta">
             <a class="btn sun" href="https://play.google.com/store/apps/details?id=dev.rise.rise">
               <span class="material-symbols-rounded">shop</span>Get it on Google Play
@@ -48,144 +52,24 @@
             <span class="tag">Works offline</span>
           </div>
         </div>
-        <div class="phone">
+        <div class="phone hero-phone">
           <span class="cam"></span>
           <div class="screen">
             <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/battle.webp" width="540" height="1080" alt="Arise ringing: a Striker battle to turn the alarm off">
+            <div class="shot slides">
+              <figure class="slide on"><img src="img/battle.webp" alt="Striker: KO them all, then score"><figcaption>Battles before breakfast</figcaption></figure>
+              <figure class="slide"><img src="img/puzzle.webp" alt="Trail: one line through every number" loading="lazy"><figcaption>Puzzles that wake your brain</figcaption></figure>
+              <figure class="slide"><img src="img/edit.webp" alt="The alarm editor" loading="lazy"><figcaption>Set an alarm in seconds</figcaption></figure>
+              <figure class="slide"><img src="img/games.webp" alt="The Games tab" loading="lazy"><figcaption>Set alarms and all games at a glance!</figcaption></figure>
+              <figure class="slide"><img src="img/fighters.webp" alt="Pick your fighter" loading="lazy"><figcaption>15 fighters, each with a super</figcaption></figure>
+              <figure class="slide"><img src="img/wake.webp" alt="The wake-up card" loading="lazy"><figcaption>Can you beat my wake-up?</figcaption></figure>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="feature flip" id="games">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--coral)">
-          <span class="kicker">Games</span>
-          <h2><span class="chip coral">28 wake-up games</span> to pick from</h2>
-          <p>Puzzles, arcade and battles. Easy, medium or hard for each one, in your order or shuffled.</p>
-          <ul>
-            <li><span class="material-symbols-rounded">extension</span>Quick Math, Memory, Pairs, Trail, Slide, Maze, Wordy, Spot, Unblock</li>
-            <li><span class="material-symbols-rounded">sports_esports</span>Pop It, Shake, Ping Pong, Mini Golf, Pool, Hop, Glide</li>
-            <li><span class="material-symbols-rounded">swords</span>Swarm, Boss Rush, Striker, Labyrinth, Heist and more</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--coral)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/games.webp" width="540" height="1080" alt="The Games tab: games per alarm, level and the Puzzles section" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--violet)">
-          <span class="kicker">Battles</span>
-          <h2><span class="chip violet">15 fighters</span> with their own supers</h2>
-          <p>Pick a set, win the round, start your day. A time-stopping Chrono, a Warden with a bear, a tornado-throwing Cyclone and more.</p>
-          <ul>
-            <li><span class="material-symbols-rounded">shuffle</span>Stuck? Switch game or change the level while it rings</li>
-            <li><span class="material-symbols-rounded">volume_off</span>Quiet while you play, rings again if you stop</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--violet)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/fighters.webp" width="540" height="1080" alt="Pick your ability: Brawler, Gunslinger, Bouncer, Warden, Slugger, Comet and more" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature flip">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--sun)">
-          <span class="kicker">Wake-ups</span>
-          <h2>Can you <span class="chip sun">beat my wake-up?</span></h2>
-          <p>Every morning you get a card: when you got up, how fast the alarm was off, your streak and your fastest. Share it and dare your friends.</p>
-          <ul>
-            <li><span class="material-symbols-rounded">local_fire_department</span>Streak, best streak, fastest and average</li>
-            <li><span class="material-symbols-rounded">calendar_month</span>A calendar of every morning you got up</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--sun)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/wake.webp" width="540" height="1080" alt="Good morning: the wake-up card with time, streak and fastest" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--sky)">
-          <span class="kicker">Alarms</span>
-          <h2><span class="chip sky">Every alarm,</span> even that one exam</h2>
-          <p>Repeat days, a one-off for a set date, or skip just the next ring without turning it off.</p>
-          <ul>
-            <li><span class="material-symbols-rounded">event</span>A one-off for next Thursday rings next Thursday</li>
-            <li><span class="material-symbols-rounded">schedule</span>Follows your phone's 12- or 24-hour clock</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--sky)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/alarms.webp" width="540" height="1080" alt="The Alarms tab: weekday, weekend and a dated exam alarm" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature flip" id="plans">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--mint)">
-          <span class="kicker">Plans</span>
-          <h2><span class="chip mint">Study plans</span> that ring you back</h2>
-          <p>A study or work day of check-ins: study, break, lunch, back to it. Each one rings until you play.</p>
-          <ul>
-            <li><span class="material-symbols-rounded">view_timeline</span>The day as one bar: study, breaks, free time</li>
-            <li><span class="material-symbols-rounded">insights</span>Stats for the hours you put in</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--mint)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/plans.webp" width="540" height="1080" alt="The Plans tab: Study days and My day with its day bar" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--lime)">
-          <span class="kicker">Timers</span>
-          <h2><span class="chip lime">Timers</span> you can't ignore</h2>
-          <p>Five minutes to an hour and a half, or any time you like. It rings until you play.</p>
-          <ul>
-            <li><span class="material-symbols-rounded">favorite</span>Heart the ones you use and they come first</li>
-            <li><span class="material-symbols-rounded">bedtime</span>Quick naps: pick a length, pick your games, drift off</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--lime)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <img src="img/timers.webp" width="540" height="1080" alt="The Timers tab: presets, custom time and your hearted times" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="block">
+    <section class="block" id="reliable">
       <div class="wrap">
         <div class="section-head">
           <span class="kicker">Reliable</span>
@@ -195,9 +79,131 @@
           <div class="tile sun"><div class="ic"><span class="material-symbols-rounded">alarm_on</span></div><h3>Exact alarms</h3><p>On time in battery saver and deep sleep</p></div>
           <div class="tile sky"><div class="ic"><span class="material-symbols-rounded">replay</span></div><h3>Backup alarm</h3><p>90 seconds later, in case the first fails</p></div>
           <div class="tile violet"><div class="ic"><span class="material-symbols-rounded">restart_alt</span></div><h3>Survives a restart</h3><p>Rings again before you even unlock</p></div>
-          <div class="tile coral"><div class="ic"><span class="material-symbols-rounded">power_off</span></div><h3>Missed while off</h3><p>Rings for alarms missed while the phone was off</p></div>
-          <div class="tile orange"><div class="ic"><span class="material-symbols-rounded">battery_alert</span></div><h3>Low battery alarm</h3><p>Wakes you to plug in before it dies</p></div>
-          <div class="tile mint"><div class="ic"><span class="material-symbols-rounded">volume_up</span></div><h3>Never too quiet</h3><p>Volume stays at 70% or more</p></div>
+          <div class="tile coral"><div class="ic"><span class="material-symbols-rounded">power_off</span></div><h3>Missed while off</h3><p>Rings as soon as the phone is back on</p></div>
+          <div class="tile orange"><div class="ic"><span class="material-symbols-rounded">battery_alert</span></div><h3>Low battery alarm</h3><p>Reminds you to plug in before it dies</p></div>
+          <div class="tile mint"><div class="ic"><span class="material-symbols-rounded">rule</span></div><h3>Checks your settings</h3><p>Tells you if one could silence an alarm</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature flip" id="games">
+      <div class="wrap">
+        <div class="text" style="--accent: var(--coral)">
+          <span class="kicker">Games</span>
+          <h2><span class="chip coral">28 wake-up games</span> to pick from</h2>
+          <ul>
+            <li><span class="material-symbols-rounded">extension</span>Puzzles: Quick Math, Memory, Trail, Wordy and more</li>
+            <li><span class="material-symbols-rounded">sports_esports</span>Arcade: Pop It, Ping Pong, Mini Golf, Pool and more</li>
+            <li><span class="material-symbols-rounded">swords</span>Battles: Swarm, Boss Rush, Striker, Labyrinth and more</li>
+            <li><span class="material-symbols-rounded">tune</span>Easy, medium or hard, with a time estimate</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--coral)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/games.webp" alt="The Games tab" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="wrap">
+        <div class="text" style="--accent: var(--violet)">
+          <span class="kicker">Battles</span>
+          <h2><span class="chip violet">15 fighters</span> with their own supers</h2>
+          <ul>
+            <li><span class="material-symbols-rounded">bolt</span>Chrono stops time, Warden brings a bear</li>
+            <li><span class="material-symbols-rounded">shuffle</span>Stuck? Switch game or level while it rings</li>
+            <li><span class="material-symbols-rounded">volume_off</span>Quiet while you play, rings if you stop</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--violet)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/fighters.webp" alt="Pick your ability" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature flip">
+      <div class="wrap">
+        <div class="text" style="--accent: var(--sun)">
+          <span class="kicker">Wake-ups</span>
+          <h2>Can you <span class="chip sun">beat my wake-up?</span></h2>
+          <ul>
+            <li><span class="material-symbols-rounded">timer</span>How fast the alarm was off, every morning</li>
+            <li><span class="material-symbols-rounded">calendar_month</span>A calendar with each morning's time</li>
+            <li><span class="material-symbols-rounded">ios_share</span>Share the card, dare your friends</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--sun)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/wake.webp" alt="Good morning: the wake-up card" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature" id="alarms">
+      <div class="wrap">
+        <div class="text" style="--accent: var(--sky)">
+          <span class="kicker">Alarms</span>
+          <h2><span class="chip sky">Every alarm,</span> even that one exam</h2>
+          <ul>
+            <li><span class="material-symbols-rounded">repeat</span>Repeat days, or a one-off for a set date</li>
+            <li><span class="material-symbols-rounded">skip_next</span>Skip just the next ring</li>
+            <li><span class="material-symbols-rounded">schedule</span>12-hour or 24-hour, your pick</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--sky)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/edit.webp" alt="The alarm editor" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature flip" id="plans">
+      <div class="wrap">
+        <div class="text" style="--accent: var(--mint)">
+          <span class="kicker">Plans</span>
+          <h2><span class="chip mint">Study plans</span> that ring you back</h2>
+          <ul>
+            <li><span class="material-symbols-rounded">view_timeline</span>The day as one bar: study, breaks, free time</li>
+            <li><span class="material-symbols-rounded">notifications_active</span>Each check-in rings until you play</li>
+            <li><span class="material-symbols-rounded">insights</span>Stats for the hours you put in</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--mint)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/plans.webp" alt="The Plans tab" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="wrap">
+        <div class="text" style="--accent: var(--lime)">
+          <span class="kicker">Timers</span>
+          <h2><span class="chip lime">Timers</span> you can&rsquo;t ignore</h2>
+          <ul>
+            <li><span class="material-symbols-rounded">timer</span>5 minutes to 1&frac12; hours, or any time</li>
+            <li><span class="material-symbols-rounded">favorite</span>Heart your recent times</li>
+            <li><span class="material-symbols-rounded">bedtime</span>Quick naps that ring until you play</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--lime)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/timers.webp" alt="The Timers tab" loading="lazy"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -207,12 +213,20 @@
         <div class="tile sun">
           <div class="ic"><span class="material-symbols-rounded">lock_open</span></div>
           <h3>Free, with one optional unlock</h3>
-          <p>9 games free forever, with every alarm, timer, plan and safety feature. Arise Full unlocks all 28 games, and every future one, for one payment. No subscription, no ads.</p>
+          <ul class="mini">
+            <li>9 games and every alarm feature, free</li>
+            <li>All 28 games for one payment</li>
+            <li>No subscription, no ads</li>
+          </ul>
         </div>
         <div class="tile mint">
           <div class="ic"><span class="material-symbols-rounded">shield</span></div>
           <h3>Private by design</h3>
-          <p>No account, no analytics, no tracking. Your alarms and wake-ups never leave your phone. <a href="privacy/">Privacy policy</a></p>
+          <ul class="mini">
+            <li>No account, no analytics, no tracking</li>
+            <li>Everything stays on your phone</li>
+            <li><a href="privacy/">Privacy policy</a></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -235,5 +249,33 @@
       </nav>
     </div>
   </footer>
+
+  <script>
+    // Hero: the app's screens one after another, each zooming and sliding in.
+    (function () {
+      var s = document.querySelectorAll('.slides .slide'), i = 0;
+      if (s.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      setInterval(function () {
+        var a = s[i]; i = (i + 1) % s.length; var b = s[i];
+        a.classList.remove('on'); a.classList.add('off');
+        b.classList.remove('off'); b.classList.add('on');
+        setTimeout(function () { a.classList.remove('off'); }, 700);
+      }, 2800);
+    })();
+    // Section links: bring the section's card and phone to the middle of
+    // the screen, clear of the sticky header.
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var t = document.querySelector(a.getAttribute('href'));
+        if (!t) return;
+        e.preventDefault();
+        var box = (t.querySelector('.wrap') || t).getBoundingClientRect();
+        var head = 64, room = innerHeight - head;
+        var y = scrollY + box.top - head - Math.max(0, (room - box.height) / 2);
+        scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        history.replaceState(null, '', a.getAttribute('href'));
+      });
+    });
+  </script>
 </body>
 </html>
