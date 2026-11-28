@@ -57,12 +57,11 @@
           <div class="screen">
             <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
             <div class="shot slides">
-              <figure class="slide on"><img src="img/battle.webp" alt="Striker: KO them all, then score"><figcaption>Battles before breakfast</figcaption></figure>
-              <figure class="slide"><img src="img/puzzle.webp" alt="Trail: one line through every number" loading="lazy"><figcaption>Puzzles that wake your brain</figcaption></figure>
-              <figure class="slide"><img src="img/edit.webp" alt="The alarm editor" loading="lazy"><figcaption>Set an alarm in seconds</figcaption></figure>
-              <figure class="slide"><img src="img/games.webp" alt="The Games tab" loading="lazy"><figcaption>Set alarms and all games at a glance!</figcaption></figure>
-              <figure class="slide"><img src="img/fighters.webp" alt="Pick your fighter" loading="lazy"><figcaption>15 fighters, each with a super</figcaption></figure>
-              <figure class="slide"><img src="img/wake.webp" alt="The wake-up card" loading="lazy"><figcaption>Can you beat my wake-up?</figcaption></figure>
+              <figure class="slide on"><video src="video/alarm.mp4" muted playsinline preload="auto" aria-label="Setting an alarm"></video></figure>
+              <figure class="slide"><video src="video/battle.mp4" muted playsinline preload="metadata" aria-label="A Striker battle"></video></figure>
+              <figure class="slide"><video src="video/pop.mp4" muted playsinline preload="metadata" aria-label="Slicing bubbles in Pop It"></video></figure>
+              <figure class="slide"><video src="video/trail.mp4" muted playsinline preload="metadata" aria-label="Trail, a puzzle"></video></figure>
+              <figure class="slide"><video src="video/games.mp4" muted playsinline preload="metadata" aria-label="The Games tab"></video></figure>
             </div>
           </div>
         </div>
@@ -109,6 +108,26 @@
     </section>
     <section class="feature">
       <div class="wrap">
+        <div class="text" style="--accent: var(--lime)">
+          <span class="kicker">Timers</span>
+          <h2><span class="chip lime">Timers</span> you can&rsquo;t ignore</h2>
+          <ul>
+            <li><span class="material-symbols-rounded">timer</span>5 minutes to 1&frac12; hours, or any time</li>
+            <li><span class="material-symbols-rounded">favorite</span>Heart your recent times</li>
+            <li><span class="material-symbols-rounded">bedtime</span>Quick naps that ring until you play</li>
+          </ul>
+        </div>
+        <div class="phone" style="--glow: var(--lime)">
+          <span class="cam"></span>
+          <div class="screen">
+            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
+            <div class="shot"><img src="img/timers.webp" alt="The Timers tab" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature flip">
+      <div class="wrap">
         <div class="text" style="--accent: var(--violet)">
           <span class="kicker">Battles</span>
           <h2><span class="chip violet">15 fighters</span> with their own supers</h2>
@@ -127,7 +146,7 @@
         </div>
       </div>
     </section>
-    <section class="feature flip">
+    <section class="feature">
       <div class="wrap">
         <div class="text" style="--accent: var(--sun)">
           <span class="kicker">Wake-ups</span>
@@ -147,7 +166,7 @@
         </div>
       </div>
     </section>
-    <section class="feature" id="alarms">
+    <section class="feature flip" id="alarms">
       <div class="wrap">
         <div class="text" style="--accent: var(--sky)">
           <span class="kicker">Alarms</span>
@@ -167,7 +186,7 @@
         </div>
       </div>
     </section>
-    <section class="feature flip" id="plans">
+    <section class="feature" id="plans">
       <div class="wrap">
         <div class="text" style="--accent: var(--mint)">
           <span class="kicker">Plans</span>
@@ -183,26 +202,6 @@
           <div class="screen">
             <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
             <div class="shot"><img src="img/plans.webp" alt="The Plans tab" loading="lazy"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="feature">
-      <div class="wrap">
-        <div class="text" style="--accent: var(--lime)">
-          <span class="kicker">Timers</span>
-          <h2><span class="chip lime">Timers</span> you can&rsquo;t ignore</h2>
-          <ul>
-            <li><span class="material-symbols-rounded">timer</span>5 minutes to 1&frac12; hours, or any time</li>
-            <li><span class="material-symbols-rounded">favorite</span>Heart your recent times</li>
-            <li><span class="material-symbols-rounded">bedtime</span>Quick naps that ring until you play</li>
-          </ul>
-        </div>
-        <div class="phone" style="--glow: var(--lime)">
-          <span class="cam"></span>
-          <div class="screen">
-            <div class="bar"><span>7:30</span><i><b style="height:6px"></b><b style="height:9px"></b><b style="height:12px"></b><span class="bat"></span></i></div>
-            <div class="shot"><img src="img/timers.webp" alt="The Timers tab" loading="lazy"></div>
           </div>
         </div>
       </div>
@@ -245,22 +244,26 @@
       <span>Arise · Android alarm clock</span>
       <nav>
         <a class="tag" href="privacy/">Privacy policy</a>
-        <a class="tag" href="https://github.com/HuaminLu/arise-privacy/issues">Contact</a>
+        <a class="tag" href="mailto:arisealarmsupport@gmail.com">Contact</a>
       </nav>
     </div>
   </footer>
 
   <script>
-    // Hero: the app's screens one after another, each zooming and sliding in.
+    // Hero: real recordings of the app, one after another; each plays to
+    // its end, then the next zooms and slides in.
     (function () {
       var s = document.querySelectorAll('.slides .slide'), i = 0;
-      if (s.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      setInterval(function () {
+      if (!s.length) return;
+      function play(k) { var v = s[k].querySelector('video'); v.currentTime = 0; v.play().catch(function () {}); return v; }
+      function next() {
         var a = s[i]; i = (i + 1) % s.length; var b = s[i];
         a.classList.remove('on'); a.classList.add('off');
         b.classList.remove('off'); b.classList.add('on');
-        setTimeout(function () { a.classList.remove('off'); }, 700);
-      }, 2800);
+        setTimeout(function () { a.classList.remove('off'); a.querySelector('video').pause(); }, 700);
+        play(i).onended = next;
+      }
+      play(0).onended = next;
     })();
     // Section links: bring the section's card and phone to the middle of
     // the screen, clear of the sticky header.
