@@ -4,7 +4,7 @@ title: Arise privacy policy
 
 # Arise privacy policy
 
-_Last updated: 27 November 2026_
+_Last updated: 28 November 2026_
 
 Arise is an alarm clock app. It is built to work entirely on your phone.
 
@@ -15,6 +15,8 @@ Arise is an alarm clock app. It is built to work entirely on your phone.
 **Sharing:** if you tap "Share" on a wake-up card, Arise makes a picture of your wake-up card and opens Android's share menu. It goes only where you choose to send it.
 
 **What Arise stores on your phone:** your alarms, timers, plans, game settings, lock settings and wake-up history. They stay in the app's own storage on your device and are deleted when you uninstall the app.
+
+**Backups:** if you tap Export under Backup, Arise writes your alarms, plans, settings and wake-up history to a file in the place you pick with Android's file picker. Arise never uploads it. Import reads a backup file you choose.
 
 **Accessibility service:** if you turn it on, Arise uses Android's accessibility service only while an alarm is ringing. It checks which app or system window is in front so it can close the power menu, notification shade and app switcher and bring the wake-up games back. It does not read the content of your screen, and nothing it sees is stored or shared.
 
